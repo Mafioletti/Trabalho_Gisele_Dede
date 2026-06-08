@@ -12,7 +12,7 @@ public class Trabalho {
                 palavra += entrada.charAt(i);
             }
         }
-
+        
         int n = palavra.length();
         if (n == 0) {
             System.out.println("Nenhuma palavra foi digitada.");
